@@ -27,14 +27,19 @@ This project analyzes employee attrition to identify workforce turnover patterns
 - Employees working overtime showed higher attrition.
 
 ## Business Questions
-1. What is the overall employee attrition rate?
-2. Which department has the highest attrition?
-3. Does overtime relate to employee attrition?
-4. How does monthly income relate to attrition?
-5. Does job satisfaction show patterns associated with employee turnover?
+
+This analysis aims to answer four key business questions:
+
+1. **Overall Attrition Rate:** What percentage of employees leave the company compared to those who stay?
+
+2. **Salary & Department Analysis:** Which departments experience the highest attrition rates, and is lower monthly income associated with higher employee turnover?
+
+3. **Job Satisfaction Impact:** How does job satisfaction relate to employee attrition across different satisfaction levels?
+
+4. **Age Demographics:** Which age groups experience the highest attrition rates, and where should HR focus its employee engagement efforts?
 
 ## Conclusion
 The analysis highlights differences in attrition across departments and employee groups. These findings can help HR teams investigate workforce retention challenges and develop data-driven strategies.
 
 ## Author
-Data Analyst Portfolio Project
+Hanan Ibrahim 
