@@ -38,6 +38,10 @@ This analysis aims to answer four key business questions:
 
 4. **Age Demographics:** Which age groups experience the highest attrition rates, and where should HR focus its employee engagement efforts?
 
+5. ##pictures of the project
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4439b01e-7880-4d78-8e49-6688db7e74f6" />
+
 ## Conclusion
 The analysis highlights differences in attrition across departments and employee groups. These findings can help HR teams investigate workforce retention challenges and develop data-driven strategies.
 
