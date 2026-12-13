@@ -40,8 +40,10 @@ This analysis aims to answer four key business questions:
 
 5. ##pictures of the project
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4439b01e-7880-4d78-8e49-6688db7e74f6" />
+<img width="2169" height="1326" alt="dashboard_all_departments" src="https://github.com/user-attachments/assets/478bceaa-be7b-4c44-8bb2-ff4a4f381052" />
 
+
+<img width="2034" height="1428" alt="dashboard_sales" src="https://github.com/user-attachments/assets/cf7869ba-9e1f-49b7-b66f-6eb8bd59d599" />
 ## Conclusion
 The analysis highlights differences in attrition across departments and employee groups. These findings can help HR teams investigate workforce retention challenges and develop data-driven strategies.
 
