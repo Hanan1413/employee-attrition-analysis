@@ -21,7 +21,7 @@ Microsoft Excel: data cleaning, IFS formulas, PivotTables, PivotCharts, slicers 
 
 *These results show associations, not proven causes.*
 
-5. ##pictures of the project
+##pictures of the project
 
    
 
