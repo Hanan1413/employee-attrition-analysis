@@ -1,42 +1,25 @@
-# employee-attrition-analysis
-An Excel-based HR analytics project exploring employee attrition patterns, identifying key turnover factors, and uncovering insights to support data-driven employee retention decisions.
-
 # Employee Attrition Analysis
 
-## Project Overview
-This project analyzes employee attrition to identify workforce turnover patterns and understand the factors associated with employee resignations.
+An Excel HR analytics project on 1,470 employees, exploring why employees resign and where HR should focus.
 
-## Dataset
-- Total Employees: 1,470
-- Employees Who Left: 237
-- Active Employees: 1,233
-- Overall Attrition Rate: 16.12%
-
-## Tools Used
-- Microsoft Excel
-- Pivot Tables
-- Data Cleaning
-- Data Analysis
-- Data Visualization
+<!-- Add your dashboard screenshot: upload dashboard.png, then remove these comment marks
+![Dashboard](dashboard.png)
+-->
 
 ## Key Findings
-- Overall employee attrition rate: 16.12%.
-- Sales department attrition rate: 20.63%.
-- HR department attrition rate: 19.05%.
-- Research & Development attrition rate: 13.84%.
-- Employees working overtime showed higher attrition.
 
-## Business Questions
+- **16.12%** of employees resigned (237 of 1,470).
+- **Sales** has the highest attrition (20.63%), followed by HR (19.05%) and R&D (13.84%).
+- **Overtime:** in Sales, 37.50% attrition with overtime vs. 13.84% without.
+- **Income:** resigned employees averaged $4,787 per month vs. $6,833 for current ones.
+- **Satisfaction:** attrition is 22.84% at Low and 11.33% at Very High.
+- **Age:** employees aged 18-30 leave the most (25.91%).
 
-This analysis aims to answer four key business questions:
+## Tools & Process
 
-1. **Overall Attrition Rate:** What percentage of employees leave the company compared to those who stay?
+Microsoft Excel: data cleaning, IFS formulas, PivotTables, PivotCharts, slicers and dashboards.
 
-2. **Salary & Department Analysis:** Which departments experience the highest attrition rates, and is lower monthly income associated with higher employee turnover?
-
-3. **Job Satisfaction Impact:** How does job satisfaction relate to employee attrition across different satisfaction levels?
-
-4. **Age Demographics:** Which age groups experience the highest attrition rates, and where should HR focus its employee engagement efforts?
+*These results show associations, not proven causes.*
 
 5. ##pictures of the project
 
